@@ -22,18 +22,25 @@ The work in this repository covers:
 
 ## Repository Structure
 
-| Area | What It Contains |
-|---|---|
-| `01-security-operations/` | Labs and projects related to analyst operations, monitoring, scanning, fingerprinting, and operational security tasks |
-| `02-threat-intelligence/` | Threat intelligence, OTX, STIX/TAXII, IOC research, enrichment, and intelligence analysis |
-| `03-vulnerability-management/` | Vulnerability scanning, analysis, prioritization, remediation, and reporting |
-| `04-incident-response/` | Incident-response exercises, reporting, public incident review, timelines, and response documentation |
-| `05-attack-framework-mapping/` | MITRE ATT&CK mapping and adversary-behavior analysis |
-| `06-automation-and-ai-security/` | Automation, SOAR-style workflows, AI-assisted analysis, and CS0-004-focused additions |
-| `07-integrated-projects/` | Multi-skill analyst projects that combine multiple domains |
-| `08-capstone/` | End-to-end analyst casework and final portfolio-grade capstone material |
-| `templates/` | Reusable report, lab, evidence, and project templates |
-| `docs/` | Portfolio index, skills matrix, methodology notes, and supporting documentation |
+| Area | What It Contains | Status |
+|---|---|---|
+| `01-security-operations/` | Host firewalls, hardening baselines, lab build, scanning, fingerprinting and scan identification | Active |
+| `02-threat-intelligence/` | Threat intelligence, OTX, STIX/TAXII, IOC research and intelligence analysis | Active |
+| `03-vulnerability-management/` | Vulnerability scanning, scanner enrichment, analysis, prioritization and remediation | Active |
+| `04-incident-response/` | Incident-response planning, containment, sanitization, log and preservation analysis | Active |
+| `05-security-reporting/` | Leadership reporting, public incident critique and incident documentation | Active |
+| `06-attack-framework-mapping/` | Further MITRE ATT&CK and adversary-behaviour analysis | Planned |
+| `07-automation-and-ai-security/` | Automation, SOAR-style workflows, AI-assisted analysis, CS0-004 additions | Planned |
+| `08-integrated-projects/` | Multi-skill projects combining several domains | Planned |
+| `09-capstone/` | End-to-end analyst casework | Planned |
+| `templates/` | Reusable lab and project template | Active |
+| `docs/` | Project index and skills matrix | Active |
+
+Planned folders are created when their first item is completed.
+
+## Portfolio Areas
+
+See the [project index](docs/PROJECT-INDEX.md) for every completed lab, grouped by area, with links.
 
 ## Skills Demonstrated
 
@@ -111,5 +118,5 @@ This repository is actively being built as labs and projects are completed. Stud
 
 ---
 
-**Repository owner:** JVentures3007  
+**Repository owner:** J-Ventures-3007  
 **Purpose:** Cybersecurity skill portfolio and applied CySA+ study path
